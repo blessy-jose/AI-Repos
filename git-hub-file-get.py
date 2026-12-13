@@ -28,6 +28,11 @@ async def run_agent():
     all_tools = await client.get_tools()
     wanted = {"get_me", "get_file_contents"}
     tools = [t for t in all_tools if t.name in wanted]
+    # OR 
+    # tools = []
+    # for t in all_tools:
+    #   if t.name in wanted:
+    #      tools.append(t)
     print(f"2. Using {len(tools)} of {len(all_tools)} tools", flush=True)
 
     agent = create_agent("groq:openai/gpt-oss-120b", tools)
