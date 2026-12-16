@@ -1,3 +1,9 @@
 langchain[openai]
 langchain[groq]
 python-dotenv
+langchain_mcp_adapters
+streamlit
+langgraph-checkpoint-sqlite
+matplotlib
+scikit-learn
+sentence_transformers
